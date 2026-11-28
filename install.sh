@@ -27,6 +27,9 @@ link() {
 link "$REPO/AGENTS.md" "$HOME/.claude/CLAUDE.md"   # Claude Code
 link "$REPO/AGENTS.md" "$HOME/.codex/AGENTS.md"    # Codex
 
+# Shell functions
+link "$REPO/shell/fish/cw.fish" "$HOME/.config/fish/functions/cw.fish"  # cw: Claude in a worktree, in a Rex tab
+
 # Skills: link each one individually so skills installed by other tools are left alone.
 for skill in "$REPO"/skills/*/; do
   name="$(basename "$skill")"
