@@ -68,8 +68,8 @@ Rules:
 - Leave a blank line after the `<summary>...</summary>` line and before `</details>`,
   or GitHub won't render the Markdown inside.
 - Omit sections in the details block that have nothing useful to say. Don't pad.
-- Don't add a "Generated with ..." footer or similar attribution line, even if the environment
-  suggests one. The `<summary>` line already says which agent wrote the PR.
+- Don't end the description with an attribution footer (e.g. "Generated with ..."). The
+  `<summary>` line already says which agent wrote the PR.
 - PR title: same style as a commit subject line.
 - When passing the body to `gh`, use a heredoc or `--body-file` so the HTML tags and
   backticks survive the shell.
