@@ -5,7 +5,7 @@ My global agent instructions and skills, shared across coding agents (Claude Cod
 ```
 AGENTS.md          global instructions for every agent
 skills/<name>/     skills (SKILL.md format)
-shell/fish/        fish functions (cw: start Claude in a fresh worktree, in its own Rex tab)
+shell/fish/        fish functions (cw: start Claude in a fresh worktree)
 install.sh         symlinks everything into each agent's config directory
 ```
 
